@@ -6,4 +6,4 @@ I will speak more about the idea later, because It's almost 1 am and I need go t
 
 Things are going well so far, but I am having issues with Mongo. Working to resolve those and get everything up and running well.  Then it's on to Passport for user login.
 
-Using a NPM package called method-override to save needing to write extra javaScript or ajax requests.
+Using a NPM package called method-override for PUT requests to save needing to write extra javaScript or ajax requests.
